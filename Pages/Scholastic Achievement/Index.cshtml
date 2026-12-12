@@ -1,0 +1,50 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Scholastic_Achievement.IndexModel
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-6">
+            <h2 class="page-title">List of Parents</h2>
+        </div>
+        <div class="col-6 text-end">
+            <a asp-page="Create" class="btn btn-primary">
+                <i class="bi bi-pencil-square"></i> &nbsp;Create New Parents
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="mb-3"></div>
+
+<div class="card"><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover table-striped align-middle">
+    <thead class="thead-light">
+        <tr>
+            <td>School Attended</td>
+            <td>Grade Level</td>
+            <td>Subject Done Well</td>
+            <td>Subject Done Poorly</td>
+            <td>General Average</td>
+            <td>Teacher</td>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var obj in Model.Scholastic_Achievement)
+        {
+            <tr>
+                <td>@obj.sc_school_attended</td>
+                <td>@obj.sc_grade_level_id</td>
+                <td>@obj.sc_subject_done_well</td>
+                <td>@obj.sc_subject_done_poorly</td>
+                <td>@obj.sc_general_average</td>
+                <td>@obj.teachers.te_name</td>
+                <td>
+                    <a asp-page="Update" asp-route-id="@obj.sc_id" class="btn btn-primary mx-1">
+                        <i class="bi bi-pencil-square"></i> Update
+                    </a>
+                    <a asp-page="Delete" asp-route-id="@obj.sc_id" class="btn btn-danger mx-1">
+                        <i class="bi bi-trash3-fill"></i> Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table></div></div></div>

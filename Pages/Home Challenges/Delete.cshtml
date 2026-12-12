@@ -1,0 +1,27 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Home_Challenges.DeleteModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Create Immunization Test Information</h2>
+            <hr />
+        </div>
+
+        <div asp-validation-summary="All"></div>
+
+        <div class="mb-3">
+            <label asp-for="Home_Challenges.ho_learners_id">Learners ID</label>
+            <input asp-for="Home_Challenges.ho_learners_id" class="form-control" />
+            <span asp-validation-for="Home_Challenges.ho_learners_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Home_Challenges.ho_home_challenges_id">Learners ID</label>
+            <input asp-for="Home_Challenges.ho_home_challenges_id" class="form-control" />
+            <span asp-validation-for="Home_Challenges.ho_home_challenges_id" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>

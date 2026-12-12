@@ -1,0 +1,41 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Challenges.DeleteModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <input hidden asp-for="Challenges.ch_id" />
+
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Create Challenges Information</h2>
+            <hr />
+        </div>
+
+        <div asp-validation-summary="All"></div>
+
+        <div class="mb-3">
+            <label asp-for="Challenges.ch_challenges">Challenges</label>
+            <input asp-for="Challenges.ch_challenges" class="form-control" />
+            <span asp-validation-for="Challenges.ch_challenges" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Challenges.ch_status_id">Status</label>
+            <input asp-for="Challenges.ch_status_id" class="form-control" />
+            <span asp-validation-for="Challenges.ch_status_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Challenges.ch_grade_level_id">Grade Level</label>
+            <input asp-for="Challenges.ch_grade_level_id" class="form-control" />
+            <span asp-validation-for="Challenges.ch_grade_level_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Challenges.ch_remarks">Remarks</label>
+            <input asp-for="Challenges.ch_remarks" class="form-control" />
+            <span asp-validation-for="Challenges.ch_remarks" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>

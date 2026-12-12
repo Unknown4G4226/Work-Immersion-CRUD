@@ -1,0 +1,18 @@
+@page
+@model IndexModel
+@{ ViewData["Title"] = "Dashboard"; }
+<section class="mb-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3">
+        <div><div class="text-uppercase small fw-bold text-primary mb-2">WORK IMMERSION · RECORDS PORTAL</div><h1 class="page-title display-6">Welcome back</h1><p class="page-subtitle mb-0">Manage learner profiles and supporting school records in one place.</p></div>
+        <a asp-page="/Learners/Create" class="btn btn-primary btn-lg">＋ Add learner</a>
+    </div>
+</section>
+<div class="row g-3">
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Learners/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><div class="text-primary fw-bold small text-uppercase mb-2">Core records</div><h2 class="h4 text-body">Learners</h2><p class="text-secondary mb-0">Create, review, update, and manage learner information.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Parents/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><div class="text-primary fw-bold small text-uppercase mb-2">Family information</div><h2 class="h4 text-body">Parents</h2><p class="text-secondary mb-0">Maintain parent and guardian details linked to learners.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Teachers/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><div class="text-primary fw-bold small text-uppercase mb-2">Staff records</div><h2 class="h4 text-body">Teachers</h2><p class="text-secondary mb-0">Manage teacher profiles and protected account credentials.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Home Challenges/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><h2 class="h5 text-body">Home Challenges</h2><p class="text-secondary mb-0">View household-related learner records.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Challenges/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><h2 class="h5 text-body">Challenges</h2><p class="text-secondary mb-0">Maintain learner challenge information.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Immunization Test/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><h2 class="h5 text-body">Immunization Tests</h2><p class="text-secondary mb-0">Manage immunization-related records.</p></div></div></a></div>
+    <div class="col-12 col-md-6 col-xl-4"><a asp-page="/Scholastic Achievement/Index" class="text-decoration-none"><div class="card h-100"><div class="card-body p-4"><h2 class="h5 text-body">Scholastic Achievement</h2><p class="text-secondary mb-0">Record scholastic achievements.</p></div></div></a></div>
+</div>

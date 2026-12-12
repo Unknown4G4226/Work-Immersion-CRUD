@@ -1,0 +1,87 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Learners.IndexModel
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-6">
+            <h2 class="page-title">List of Learners</h2>
+        </div>
+        <div class="col-6 text-end">
+            <a asp-page="Create" class="btn btn-primary">
+                <i class="bi bi-pencil-square"></i> &nbsp;Create New Learners
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="mb-3"></div>
+
+<div class="card"><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover table-striped align-middle">
+    <thead class="thead-light">
+        <tr>
+            <th>Department</th>
+            <th>Grade Level</th>
+            <th>Section</th>
+            <th>Religion</th>
+            <th>Nationality</th>
+            <th>Parent's ID</th>
+            <th>Name</th>
+            <th>Contact</th>
+            <th>Address</th>
+            <th>Place of Birth</th>
+            <th>Date of Birth</th>
+            <th>Number of Children (Boys)</th>
+            <th>Number of Children (Girls)</th>
+            <th>Home Challenges ID</th>
+            <th>Challenges</th>
+            <th>Economic Status</th>
+            <th>Language Used at Home</th>
+            <th>Health Status</th>
+            <th>Health Exam ID</th>
+            <th>Diseases Since Birth</th>
+            <th>Immunization Test ID</th>
+            <th>Operation Undergone</th>
+            <th>Physical Defects</th>
+            <th>Scholastic Achievement ID</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model.Learners)
+        {
+            <tr>
+                <td>@obj.department.de_department</td>
+                <td>@obj.gradelevel.gr_grade_level</td>
+                <td>@obj.section.se_section</td>
+                <td>@obj.religion.re_religion</td>
+                <td>@obj.nationality.na_nationality</td>
+                <td>@obj.parents.pa_mother_name</td>
+                <td>@obj.le_name</td>
+                <td>@obj.le_contact</td>
+                <td>@obj.le_address</td>
+                <td>@obj.le_place_of_birth</td>
+                <td>@obj.le_date_of_birth</td>
+                <td>@obj.le_num_children_fam_boys</td>
+                <td>@obj.le_num_children_fam_girls</td>
+                <td>@obj.homechallenges.ho_home_challenges_id</td>
+                <td>@obj.challenges.ch_challenges</td>
+                <td>@obj.economicstatus.ec_status</td>
+                <td>@obj.languageusehome.la_language</td>
+                <td>@obj.healthstatus.he_status</td>
+                <td>@obj.healthexam.ex_list</td>
+                <td>@obj.diseasessicknesssincebirth.di_disease_sickness</td>
+                <td>@obj.immunizationtest.em_kind</td>
+                <td>@obj.operationundergone.op_operation</td>
+                <td>@obj.physicaldefects.ph_physical_defects</td>
+                <td>@obj.scholasticachievement.sc_subject_done_well</td>
+                <td>
+                    <a asp-page="Update" asp-route-id="@obj.le_id" class="btn btn-primary mx-1">
+                        <i class="bi bi-pencil-square"></i> Update
+                    </a>
+                    <a asp-page="Delete" asp-route-id="@obj.le_id" class="btn btn-danger mx-1">
+                        <i class="bi bi-trash3-fill"></i> Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table></div></div></div>

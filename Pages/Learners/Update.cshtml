@@ -1,0 +1,177 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Learners.UpdateModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <input hidden asp-for="Learners.le_id" />
+
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Update Learner's Information</h2>
+            <hr />
+        </div>
+
+        <div asp-validation-summary="All"></div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_deparment_id">Department</label>
+            <select asp-for="Learners.le_deparment_id" asp-items="@(new SelectList(Model.Departments, "de_id", "de_department"))" class="form-select">
+            <option disabled selected>- Department -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_grade_level_id">Grade Level</label>
+            <select asp-for="Learners.le_grade_level_id" asp-items="@(new SelectList(Model.Grade_Levels, "gr_id", "gr_grade_level"))" class="form-select">
+            <option disabled selected>- Grade Level -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_section_id">Section</label>
+            <select asp-for="Learners.le_section_id" asp-items="@(new SelectList(Model.Sections, "se_id", "se_section"))" class="form-select">
+            <option disabled selected>- Section -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_religion_id">Religion</label>
+            <select asp-for="Learners.le_religion_id" asp-items="@(new SelectList(Model.Religions, "re_id", "re_religion"))" class="form-select">
+            <option disabled selected>- Religion -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_nationality_id">Nationality</label>
+            <select asp-for="Learners.le_nationality_id" asp-items="@(new SelectList(Model.Nationalities, "na_id", "na_nationality"))" class="form-select">
+            <option disabled selected>- Nationality -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_parent_id">Parents ID</label>
+            <select asp-for="Learners.le_parent_id" asp-items="@(new SelectList(Model.Parents, "pa_id", "pa_mother_name", "pa_father_name"))" class="form-select">
+            <option disabled selected>- Parents -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_name">Name</label>
+            <input for asp-for="Learners.le_name" class="form-control" />
+            <span asp-validation-for="Learners.le_name" class="text-danger"></span>
+        </div>
+        
+        <div class="mb-3">
+            <label asp-for="Learners.le_contact">Contact</label>
+            <input for asp-for="Learners.le_contact" class="form-control" />
+            <span asp-validation-for="Learners.le_contact" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_address">Address</label>
+            <input for asp-for="Learners.le_address" class="form-control" />
+            <span asp-validation-for="Learners.le_address" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_place_of_birth">Place of Birth</label>
+            <input for asp-for="Learners.le_place_of_birth" class="form-control" />
+            <span asp-validation-for="Learners.le_place_of_birth" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_date_of_birth">Date of Birth</label>
+            <input for asp-for="Learners.le_date_of_birth" class="form-control" />
+            <span asp-validation-for="Learners.le_date_of_birth" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_num_children_fam_boys">Number of Children (Boys)</label>
+            <input asp-for="Learners.le_num_children_fam_boys" class="form-control" />
+            <span asp-validation-for="Learners.le_num_children_fam_boys" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_num_children_fam_girls">Number of Children (Girls)</label>
+            <input asp-for="Learners.le_num_children_fam_girls" class="form-control" />
+            <span asp-validation-for="Learners.le_num_children_fam_girls" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_home_challenges_id">Home Challenges ID</label>
+            <select asp-for="Learners.le_home_challenges_id" asp-items="@(new SelectList(Model.Home_Challenges, "ho_id", "ho_learners_id", "ho_home_challenges"))" class="form-select">
+            <option disabled selected>- Home_Challenges -</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Learners.le_challenges_id">Challenges ID</label>
+            <select asp-for="Learners.le_challenges_id" asp-items="@(new SelectList(Model.Challenges, "ch_id", "ch_challenges"))" class="form-select">
+            <option disabled selected>- Challenges -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_economic_status_id">Economic Status ID</label>
+            <select asp-for="Learners.le_economic_status_id" asp-items="@(new SelectList(Model.Economic_Statuses, "ec_id", "ec_status"))" class="form-select">
+            <option disabled selected>- Economic Status ID -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_language_use_id">Language Used at Home</label>
+            <select asp-for="Learners.le_language_use_id" asp-items="@(new SelectList(Model.Languages_Used_Home, "la_id", "la_language"))" class="form-select">
+            <option disabled selected>- Language Used at Home</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_status_id">Health Status</label>
+            <select asp-for="Learners.le_status_id" asp-items="@(new SelectList(Model.Health_Statuses, "he_id", "he_status"))" class="form-select">
+            <option disabled selected>- Health Status -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_health_exam_id">Health Exam ID</label>
+            <select asp-for="Learners.le_health_exam_id" asp-items="@(new SelectList(Model.Health_Exams, "ex_id", "ex_list"))" class="form-select">
+            <option disabled selected>-Health Exam ID</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_diseases_sickness_since_birth_id">Diseases Since Birth</label>
+            <select asp-for="Learners.le_diseases_sickness_since_birth_id" asp-items="@(new SelectList(Model.Diseases_Sickness_Since_Births, "di_id", "di_disease_sickness"))" class="form-select">
+            <option disabled selected>- Diseases Since Birth -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_immunization_test_id">Immunization Test ID</label>
+            <select asp-for="Learners.le_immunization_test_id" asp-items="@(new SelectList(Model.Immunization_Tests, "em_id", "em_kind"))" class="form-select">
+            <option disabled selected>- Immunization Test ID -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_operation_undergone_id">Operation Undergone ID</label>
+            <select asp-for="Learners.le_operation_undergone_id" asp-items="@(new SelectList(Model.Operation_Undergones, "op_id", "op_operation"))" class="form-select">
+            <option disabled selected>- Operation Undergone -</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Learners.le_physical_defects_id">Physical Defects</label>
+            <select asp-for="Learners.le_physical_defects_id" asp-items="@(new SelectList(Model.Physical_Defects, "ph_id", "ph_physical_defects"))" class="form-select">
+            <option disabled selected>- Operation Undergone -</option>
+            </select>
+        </div>
+        
+        <div class="mb-3">
+            <label asp-for="Learners.le_scholastic_achievement_id">Scholastic Achievement ID</label>
+            <select asp-for="Learners.le_scholastic_achievement_id" asp-items="@(new SelectList(Model.Scholastic_Achievements, "sc_id", "sc_general_average"))" class="form-select">
+            <option disabled selected>- Scholastic Achievement ID -</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Update</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>

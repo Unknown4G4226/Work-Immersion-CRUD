@@ -1,0 +1,35 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Immunization_Test.DeleteModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <input hidden asp-for="Immunization_Test.em_id" />
+
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Create Immunization Test Information</h2>
+            <hr />
+        </div>
+
+        <div asp-validation-summary="All"></div>
+
+        <div class="mb-3">
+            <label asp-for="Immunization_Test.em_kind">Kind Given</label>
+            <input asp-for="Immunization_Test.em_kind" class="form-control" />
+            <span asp-validation-for="Immunization_Test.em_kind" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Immunization_Test.em_date_given">Date Given</label>
+            <input asp-for="Immunization_Test.em_date_given" class="form-control" />
+            <span asp-validation-for="Immunization_Test.em_date_given" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Immunization_Test.em_remarks">Remarks</label>
+            <input asp-for="Immunization_Test.em_remarks" class="form-control" />
+            <span asp-validation-for="Immunization_Test.em_remarks" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>

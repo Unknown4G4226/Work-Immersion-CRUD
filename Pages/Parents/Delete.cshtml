@@ -1,0 +1,77 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Parents.DeleteModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <input hidden asp-for="Parents.pa_id" />
+
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Update Parent's Information</h2>
+            <hr />
+        </div>
+
+        <div asp-validation-summary="All"></div>
+
+         <div class="mb-3">
+            <label asp-for="Parents.pa_mother_name">Mother's Name</label>
+            <input for asp-for="Parents.pa_mother_name" class="form-control" />
+            <span asp-validation-for="Parents.pa_mother_name" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_father_name">Father's Name</label>
+            <input for asp-for="Parents.pa_father_name" class="form-control" />
+            <span asp-validation-for="Parents.pa_father_name" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_mother_educ_attain_id">Mother's Educational Attainment</label>
+            <input for asp-for="Parents.pa_mother_educ_attain_id" class="form-control" />
+            <span asp-validation-for="Parents.pa_mother_educ_attain_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_father_educ_attain_id">Father's Educational Attainment</label>
+            <input for asp-for="Parents.pa_father_educ_attain_id" class="form-control" />
+            <span asp-validation-for="Parents.pa_father_educ_attain_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_mother_religion_id">Mother's Religion</label>
+            <input for asp-for="Parents.pa_mother_religion_id" class="form-control" />
+            <span asp-validation-for="Parents.pa_mother_religion_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_father_religion_id">Father's Religion</label>
+            <input for asp-for="Parents.pa_father_religion_id" class="form-control" />
+            <span asp-validation-for="Parents.pa_father_religion_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_mother_deceased_date">Mother's Deceased Date</label>
+            <input for asp-for="Parents.pa_mother_deceased_date" class="form-control" />
+            <span asp-validation-for="Parents.pa_mother_deceased_date" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_father_deceased_date">Father's Deceased Date</label>
+            <input for asp-for="Parents.pa_father_deceased_date" class="form-control" />
+            <span asp-validation-for="Parents.pa_father_deceased_date" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_mother_cause_death">Mother's Cause of Death</label>
+            <input for asp-for="Parents.pa_mother_cause_death" class="form-control" />
+            <span asp-validation-for="Parents.pa_mother_cause_death" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Parents.pa_father_cause_death">father's Cause of Death</label>
+            <input for asp-for="Parents.pa_father_cause_death" class="form-control" />
+            <span asp-validation-for="Parents.pa_father_cause_death" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>

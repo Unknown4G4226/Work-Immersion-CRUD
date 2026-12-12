@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.log
+.env
+appsettings.*.local.json
+# Keep the empty starter database, but never commit SQLite runtime data/sidecars.
+database/*.db-wal
+database/*.db-shm
+database/*.db-journal

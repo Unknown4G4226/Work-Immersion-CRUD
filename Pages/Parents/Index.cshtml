@@ -1,0 +1,58 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Parents.IndexModel
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-6">
+            <h2 class="page-title">List of Parents</h2>
+        </div>
+        <div class="col-6 text-end">
+            <a asp-page="Create" class="btn btn-primary">
+                <i class="bi bi-pencil-square"></i> &nbsp;Create New Parents
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="mb-3"></div>
+
+<div class="card"><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover table-striped align-middle">
+    <thead class="thead-light">
+        <tr>
+            <th>Mother's Name</th>
+            <th>Father's Name</th>
+            <th>Mother's Educational Attainment</th>
+            <th>Father's Educational Attainment</th>
+            <th>Mother's Religion</th>
+            <th>Father's Religion</th>
+            <th>Mother's Deseased Date</th>
+            <th>Father's Deceased Date</th>
+            <th>Mother's Cause of Death</th>
+            <th>Father's Cause of Death</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model.Parents)
+        {
+          <tr>
+                 <td>@obj.pa_mother_name</td>
+                 <td>@obj.pa_father_name</td>
+                 <td>@obj.pa_mother_educ_attain_id</td>
+                 <td>@obj.pa_father_educ_attain_id</td>
+                 <td>@obj.pa_mother_religion_id</td>
+                 <td>@obj.pa_father_religion_id</td>
+                 <td>@obj.pa_mother_deceased_date</td>
+                 <td>@obj.pa_father_deceased_date</td>
+                 <td>@obj.pa_mother_cause_death</td>
+                 <td>@obj.pa_father_cause_death</td>
+                 <td>
+                 <a asp-page="Update" asp-route-id="@obj.pa_id" class="btn btn-primary mx-1">
+                         <i class="bi bi-pencil-square"></i> Update
+                 </a>
+                 <a asp-page="Delete" asp-route-id="@obj.pa_id" class="btn btn-danger mx-1">
+                         <i class="bi bi-trash3-fill"></i> Delete
+                 </a>
+                 </td>
+          </tr>
+        }
+    </tbody>
+</table></div></div></div>

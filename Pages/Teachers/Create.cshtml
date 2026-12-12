@@ -1,0 +1,69 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Teachers.CreateModel
+<form method="post">
+    <div class="border-bottom pt-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Create Teacher's Information</h2>
+            <hr />
+        </div>
+    
+         <div asp-validation-summary="All"></div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_name">Teacher's Name</label>
+               <input asp-for="Teachers.te_name" class="form-control" />
+               <span asp-validation-for="Teachers.te_name" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+                <label asp-for="Teachers.te_position_id">Position</label>
+                <input asp-for="Teachers.te_position_id" class="form-control" />
+                <span asp-validation-for="Teachers.te_position_id" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_department_id">Department</label>
+               <input asp-for="Teachers.te_department_id" class="form-control" />
+               <span asp-validation-for="Teachers.te_department_id" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_grade_level_id">Grade Level</label>
+               <input asp-for="Teachers.te_grade_level_id" class="form-control" />
+               <span asp-validation-for="Teachers.te_grade_level_id" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_section_id">Section</label>
+               <input asp-for="Teachers.te_section_id" class="form-control" />
+               <span asp-validation-for="Teachers.te_section_id" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_contact">Contact</label>
+               <input asp-for="Teachers.te_contact" class="form-control" />
+               <span asp-validation-for="Teachers.te_contact" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_address">Address</label>
+               <input asp-for="Teachers.te_address" class="form-control" />
+               <span asp-validation-for="Teachers.te_address" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+               <label asp-for="Teachers.te_username">Username</label>
+               <input asp-for="Teachers.te_username" class="form-control" />
+               <span asp-validation-for="Teachers.te_username" class="text-danger"></span>
+         </div>
+
+         <div class="mb-3">
+            <label asp-for="NewPassword" class="form-label">Password</label>
+            <input asp-for="NewPassword" type="password" class="form-control" autocomplete="new-password" />
+            <span asp-validation-for="NewPassword" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Create</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form>

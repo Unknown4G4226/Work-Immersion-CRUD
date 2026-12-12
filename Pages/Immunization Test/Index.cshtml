@@ -1,0 +1,44 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Immunization_Test.IndexModel
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="row col-6">
+            <h2 class="text-bg-black primary">List of Immunization Test</h2>
+        </div>
+        <div class="col-6 text-end">
+            <a asp-page="Create" class="btn btn-primary">
+                <i class="bi bi-pencil-square"></i> &nbsp;Create New Immunization Test
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="mb-3"></div>
+
+<div class="card"><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover table-striped align-middle">
+    <thead class="thead-light">
+        <tr>
+            <td>Kind of Vaccine</td>
+            <td>Date Given</td>
+            <td>Remarks</td>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model.Immunization_Test)
+        {
+            <tr>
+                <td>@obj.em_kind</td>
+                <td>@obj.em_date_given</td>
+                <td>@obj.em_remarks</td>
+                <td>
+                     <a asp-page="Update" asp-route-id="@obj.em_id" class="btn btn-primary mx-1">
+                             <i class="bi bi-pencil-square"></i> Update
+                     </a>
+                    <a asp-page="Delete" asp-route-id="@obj.em_id" class="btn btn-danger mx-1">
+                             <i class="bi bi-trash3-fill"></i> Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table></div></div></div>

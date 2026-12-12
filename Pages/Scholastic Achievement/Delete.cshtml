@@ -1,0 +1,53 @@
+@page
+@model Work_Immersion_CRUD___Gabriel_Salvador_J._Rebullida.Pages.Scholastic_Achievement.DeleteModel
+<div class="card mx-auto" style="max-width: 920px;"><div class="card-body p-4 p-lg-5"><form method="post">
+    <input hidden asp-for="Scholastic_Achievement.sc_id" />
+
+    <div class="border p-3 mt-3">
+        <div class="row pb-4">
+            <h2 class="text-primary pl-3">Create Scholastic Achievement Information</h2>
+            <hr2 />
+        </div>
+        
+        <div asp-validation-summary="All"></div>
+
+        <div class="mb-3">
+              <label asp-for="Scholastic_Achievement.sc_school_attended">School Attended</label>
+              <input asp-for="Scholastic_Achievement.sc_school_attended" class="form-control" />
+              <span asp-validation-for="Scholastic_Achievement.sc_school_attended" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+              <label asp-for="Scholastic_Achievement.sc_grade_level_id">Grade Level</label>
+              <input asp-for="Scholastic_Achievement.sc_grade_level_id" class="form-control" />
+              <span asp-validation-for="Scholastic_Achievement.sc_grade_level_id" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+              <label asp-for="Scholastic_Achievement.sc_subject_done_well">Subject Done Well</label>
+              <input asp-for="Scholastic_Achievement.sc_subject_done_well" class="form-control" />
+              <span asp-validation-for="Scholastic_Achievement.sc_subject_done_well" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+              <label asp-for="Scholastic_Achievement.sc_subject_done_poorly">Subject Done Poorly</label>
+              <input asp-for="Scholastic_Achievement.sc_subject_done_poorly" class="form-control" />
+              <span asp-validation-for="Scholastic_Achievement.sc_subject_done_poorly" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+             <label asp-for="Scholastic_Achievement.sc_general_average">General Average</label>
+             <input asp-for="Scholastic_Achievement.sc_general_average" class="form-control" />
+             <span asp-validation-for="Scholastic_Achievement.sc_general_average" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+             <label asp-for="Scholastic_Achievement.sc_teacher_id">General Average</label>
+             <input asp-for="Scholastic_Achievement.sc_teacher_id" class="form-control" />
+             <span asp-validation-for="Scholastic_Achievement.sc_teacher_id" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:150px;">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary" style="width:150px;">Back to List</a>
+    </div>
+</form></div></div>
